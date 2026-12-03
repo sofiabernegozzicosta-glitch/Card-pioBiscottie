@@ -92,6 +92,9 @@ h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;letter-spacing:-.0
 .tabs button.tab-monte{border-color:var(--blue);background:var(--blue-soft);color:var(--blue-ink)}
 .tabs button.tab-monte[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#13284a}
 @media (max-width:640px){.promo{grid-template-columns:1fr;padding:14px 16px;gap:.6rem;margin-top:.8rem}.promo-t span{font-size:.86rem}.promo-go{justify-self:start;min-height:42px}.intro{padding-top:20px}.intro h1{font-size:2rem;margin:.25rem 0 .35rem}.intro p{font-size:.95rem}}
+.verso{margin:.3rem 0 0;padding:.15rem 0 .15rem 1rem;border-left:3px solid var(--blue)}
+.intro .verso p{max-width:none}
+.verso cite{display:block;margin-top:.35rem;font:700 .72rem var(--text);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--blue-ink)}
 .modos-mini{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin-top:.9rem;padding:.55rem .7rem;border-radius:14px;background:var(--choc);color:var(--on-choc);font-size:.88rem}
 .modos-mini span{display:inline-flex;align-items:center;gap:.35rem}
 .modos-mini svg{width:16px;height:16px}
@@ -271,7 +274,7 @@ footer small{opacity:.6}
   <div class="wrap">
     <div class="eyebrow">Cardápio Biscottiê</div>
     <h1>Mais que cookies, é felicidade.</h1>
-    <p>Cookies artesanais que derretem no meio. Escolha, monte seu pedido e envie direto pelo WhatsApp.</p>
+    <blockquote class="verso"><p>“Tudo o que fizerem, façam de todo o coração,<br>como para o Senhor.”</p><cite>Colossenses 3:23</cite></blockquote>
     <div class="modos-mini">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><b>Pronta entrega</b></span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>Sob encomenda</b></span>
